@@ -51,9 +51,9 @@ jobs:
         if: github.event_name == 'push'
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release upload ${{ env.TAG }} "Catppuccin VS Themes\bin\Release\Catppuccin.for.Visual.Studio.vsix"
+        run: gh release upload --clobber ${{ env.TAG }} "Catppuccin VS Themes\bin\Release\Catppuccin.for.Visual.Studio.vsix"
       - name: Publish to Visual Studio Marketplace
-        uses: madskristensen/publish-marketplace@v2.2.2
+        uses: madskristensen/publish-marketplace@v2.2.3
         with:
           extension-file: Catppuccin VS Themes/bin/Release/Catppuccin.for.Visual.Studio.vsix
           publish-manifest-file: Catppuccin VS Themes/marketplace.json
