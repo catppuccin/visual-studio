@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.7.4](https://github.com/catppuccin/visual-studio/compare/v1.7.3...v1.7.4) (2026-12-15)
+
+
+### Bug Fixes
+
+* use png footer in marketplace overview ([cac0f25](https://github.com/catppuccin/visual-studio/commit/cac0f25b1728f736d2e8207c2d16bcd4c2f1cdd6))
+
 ## [1.7.3](https://github.com/catppuccin/visual-studio/compare/v1.7.2...v1.7.3) (2026-11-24)
 
 
